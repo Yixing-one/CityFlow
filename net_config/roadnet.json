@@ -1,0 +1,889 @@
+{
+    "intersections": [
+      {
+        "id": "1",
+        "point": {"x": -200, "y": 300},
+        "width": 0,
+        "roads": ["1A", "A1"],
+        "roadLinks": [
+        ],
+        "virtual": true
+      },
+      {
+        "id": "2",
+        "point": {"x": 0, "y": 500},
+        "width": 0,
+        "roads": ["2A"],
+        "roadLinks": [],
+        "virtual": true
+      },
+      {
+        "id": "3",
+        "point": {"x": 500, "y": 500},
+        "width": 0,
+        "roads": ["3B"],
+        "roadLinks": [],
+        "virtual": true
+      },
+      {
+        "id": "4",
+        "point": {"x": 0, "y": 0},
+        "width": 0,
+        "roads": ["4C"],
+        "roadLinks": [],
+        "virtual": true
+      },
+      {
+        "id": "5",
+        "point": {"x": 600, "y": 500},
+        "width": 0,
+        "roads": ["5D"],
+        "roadLinks": [],
+        "virtual": true
+      },
+      {
+        "id": "6",
+        "point": {"x": 700, "y": 300},
+        "width": 0,
+        "roads": ["6D"],
+        "roadLinks": [],
+        "virtual": true
+      },
+      {
+        "id": "7",
+        "point": {"x": 700, "y": 0},
+        "width": 0,
+        "roads": ["7E"],
+        "roadLinks": [],
+        "virtual": true
+      },
+      {
+        "id": "8",
+        "point": {"x": 500, "y": 0},
+        "width": 0,
+        "roads": ["8E"],
+        "roadLinks": [],
+        "virtual": true
+      },
+      {
+        "id": "A",
+        "point": {"x": 100, "y": 300},
+        "width": 10,
+        "roads": ["AC", "AB", "1A", "2A", "A1"],
+        "roadLinks": [
+          {
+            "type": "go_straight",
+            "startRoad": "1A",
+            "endRoad": "AB",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 100, "y": 300},
+                  {"x": 150, "y": 300},
+                  {"x": 200, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "AB",
+            "endRoad": "A1",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 100, "y": 300},
+                  {"x": 150, "y": 300},
+                  {"x": 200, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "2A",
+            "endRoad": "AC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 100, "y": 300},
+                  {"x": 150, "y": 300},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "AC",
+            "endRoad": "2A",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 100, "y": 300},
+                  {"x": 150, "y": 300},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_right",
+            "startRoad": "AB",
+            "endRoad": "AC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 100, "y": 300},
+                  {"x": 150, "y": 300},
+                  {"x": 200, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_left",
+            "startRoad": "AC",
+            "endRoad": "AB",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 100, "y": 300},
+                  {"x": 150, "y": 300},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          }
+        ],
+        "trafficLight": {
+          "roadLinkIndices": [0, 1, 2, 3, 4, 5],
+          "lightphases": [
+            {"time": 30, "availableRoadLinks": [0, 1, 2, 3, 4, 5]}
+          ]
+        },
+        "virtual": false
+      },
+      {
+        "id": "B",
+        "point": {"x": 300, "y": 300},
+        "width": 10,
+        "roads": ["AB", "BC", "BD", "3B"],
+        "roadLinks": [
+          {
+            "type": "go_straight",
+            "startRoad": "3B",
+            "endRoad": "BC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 250, "y": 250},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "BC",
+            "endRoad": "3B",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 350, "y": 400},
+                  {"x": 400, "y": 400}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "AB",
+            "endRoad": "BD",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 250, "y": 250},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "BD", 
+            "endRoad": "AB",
+            "direction": 0,
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 350, "y": 300},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_left",
+            "startRoad": "AB", 
+            "endRoad": "BC",
+            "direction": 0,
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 350, "y": 300},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_right",
+            "startRoad": "BC",
+            "endRoad": "AB",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 250, "y": 250},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_left",
+            "startRoad": "BC",
+            "endRoad": "BD",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 350, "y": 300},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_right",
+            "startRoad": "BD",
+            "endRoad": "BC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 300},
+                  {"x": 250, "y": 250},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          }
+        ],
+        "trafficLight": {
+          "roadLinkIndices": [0, 1, 2, 3, 4, 5, 6, 7],
+          "lightphases": [
+            {"time": 30, "availableRoadLinks": [0, 1, 2, 3, 4, 5, 6, 7]}
+          ]
+        },
+        "virtual": false
+      },
+      {
+        "id": "C", 
+        "point": {"x": 200, "y": 200},
+        "width": 10,
+        "roads": ["AC", "BC", "CE", "4C"],
+        "roadLinks": [
+          {
+            "type": "go_straight",
+            "startRoad": "4C",
+            "endRoad": "BC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 150, "y": 250},
+                  {"x": 100, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "BC",
+            "endRoad": "4C",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 250, "y": 250},
+                  {"x": 300, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "AC",
+            "endRoad": "CE", 
+            "direction": 0,
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 250, "y": 250},
+                  {"x": 300, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight",
+            "startRoad": "CE",
+            "endRoad": "AC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 150, "y": 250},
+                  {"x": 100, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_left",
+            "startRoad": "BC",
+            "endRoad": "AC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 150, "y": 250},
+                  {"x": 100, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_right",
+            "startRoad": "AC",
+            "endRoad": "BC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 250, "y": 250},
+                  {"x": 300, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_left",
+            "startRoad": "CE",
+            "endRoad": "BC",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 250, "y": 250},
+                  {"x": 300, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_right",
+            "startRoad": "BC",
+            "endRoad": "CE",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 200, "y": 200},
+                  {"x": 150, "y": 250},
+                  {"x": 100, "y": 300}
+                ]
+              }
+            ]
+          }
+        ],
+        "trafficLight": {
+          "roadLinkIndices": [0, 1, 2, 3, 4, 5, 6, 7],
+          "lightphases": [
+            {"time": 30, "availableRoadLinks": [0, 1, 2, 3, 4, 5, 6, 7]}
+          ]
+        },
+        "virtual": false
+      },
+      {
+        "id": "D",
+        "point": {"x": 400, "y": 300},
+        "width": 10, 
+        "roads": ["BD", "DE", "5D", "6D"],
+        "roadLinks": [
+          {
+            "type": "go_straight",
+            "startRoad": "5D",
+            "endRoad": "DE",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 400, "y": 300},
+                  {"x": 450, "y": 300},
+                  {"x": 500, "y": 300}
+                ]
+              }
+            ]
+          }, 
+          {
+            "type": "go_straight",
+            "startRoad": "DE",
+            "endRoad": "5D",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 400, "y": 300},
+                  {"x": 450, "y": 300},
+                  {"x": 500, "y": 300}
+                ]
+              }
+            ]
+          }, 
+          {
+            "type": "go_straight",
+            "startRoad": "BD",
+            "endRoad": "6D",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 400, "y": 300},
+                  {"x": 450, "y": 300},
+                  {"x": 500, "y": 300}
+                ]
+              }
+            ]
+          }, 
+          {
+            "type": "go_straight",
+            "startRoad": "6D",
+            "endRoad": "BD",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 400, "y": 300},
+                  {"x": 450, "y": 300},
+                  {"x": 500, "y": 300}
+                ]
+              }
+            ]
+          }, 
+          {
+            "type": "turn_left",
+            "startRoad": "BD",
+            "endRoad": "DE",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 400, "y": 300},
+                  {"x": 350, "y": 200},
+                  {"x": 300, "y": 100}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_right",
+            "startRoad": "DE",
+            "endRoad": "BD",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 400, "y": 300},
+                  {"x": 450, "y": 300},
+                  {"x": 500, "y": 300}
+                ]
+              }
+            ]
+          }
+        ],
+        "trafficLight": {
+          "roadLinkIndices": [0, 1, 2, 3, 4, 5],
+          "lightphases": [
+            {"time": 30, "availableRoadLinks": [0, 1, 2, 3, 4, 5]}
+          ]
+        },
+        "virtual": false
+      },
+      {
+        "id": "E",
+        "point": {"x": 300, "y": 100},
+        "width": 10,
+        "roads": ["CE", "DE", "7E", "8E"],
+        "roadLinks": [
+          {
+            "type": "go_straight", 
+            "startRoad": "7E",
+            "endRoad": "CE",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 100},
+                  {"x": 350, "y": 200},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight", 
+            "startRoad": "CE",
+            "endRoad": "7E",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 100},
+                  {"x": 350, "y": 200},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight", 
+            "startRoad": "DE",
+            "endRoad": "8E",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 100},
+                  {"x": 350, "y": 200},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "go_straight", 
+            "startRoad": "8E",
+            "endRoad": "DE",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 100},
+                  {"x": 350, "y": 200},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_right", 
+            "startRoad": "CE",
+            "endRoad": "DE",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 100},
+                  {"x": 350, "y": 200},
+                  {"x": 400, "y": 300}
+                ]
+              }
+            ]
+          },
+          {
+            "type": "turn_left",
+            "startRoad": "DE",
+            "endRoad": "CE",
+            "laneLinks": [
+              {
+                "startLaneIndex": 0,
+                "endLaneIndex": 0,
+                "points": [
+                  {"x": 300, "y": 100},
+                  {"x": 250, "y": 200},
+                  {"x": 200, "y": 200}
+                ]
+              }
+            ]
+          }
+        ],
+        "trafficLight": {
+          "roadLinkIndices": [0, 1],
+          "lightphases": [
+            {"time": 30, "availableRoadLinks": [0, 1]}
+          ]
+        },
+        "virtual": false
+      }
+    ],
+    "roads": [
+      {
+        "id": "1A",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "1",
+        "endIntersection": "A"
+      },
+      {
+        "id": "A1",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "A",
+        "endIntersection": "1"
+      },
+      {
+        "id": "2A",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "2",
+        "endIntersection": "A"
+      },
+      {
+        "id": "A2",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "A",
+        "endIntersection": "2"
+      },
+      {
+        "id": "3B",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "3",
+        "endIntersection": "B"
+      },
+      {
+        "id": "B3",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "B",
+        "endIntersection": "3"
+      },
+      {
+        "id": "4C",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "4",
+        "endIntersection": "C"
+      },
+      {
+        "id": "C4",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "C",
+        "endIntersection": "4"
+      },
+      {
+        "id": "5D",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "5",
+        "endIntersection": "D"
+      },
+      {
+        "id": "D5",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "D",
+        "endIntersection": "5"
+      },
+      {
+        "id": "6D",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "6",
+        "endIntersection": "D"
+      },
+      {
+        "id": "D6",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "D",
+        "endIntersection": "6"
+      },
+      {
+        "id": "7E",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "7",
+        "endIntersection": "E"
+      },
+      {
+        "id": "E7",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "E",
+        "endIntersection": "7"
+      },
+      {
+        "id": "8E",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "8",
+        "endIntersection": "E"
+      },
+      {
+        "id": "E8",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "E",
+        "endIntersection": "8"
+      },
+      {
+        "id": "AB",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "A",
+        "endIntersection": "B"
+      },
+      {
+        "id": "BA",
+        "points": [{"x": 100, "y": 300}, {"x": 300, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "B",
+        "endIntersection": "A"
+      },
+      {
+        "id": "AC",
+        "points": [{"x": 100, "y": 300}, {"x": 200, "y": 200}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "A", 
+        "endIntersection": "C"
+      },
+      {
+        "id": "CA",
+        "points": [{"x": 100, "y": 300}, {"x": 200, "y": 200}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "C",
+        "endIntersection": "A"
+      },
+      {
+        "id": "BC",
+        "points": [{"x": 300, "y": 300}, {"x": 200, "y": 200}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "B",
+        "endIntersection": "C"
+      },
+      {
+        "id": "CB",
+        "points": [{"x": 300, "y": 300}, {"x": 200, "y": 200}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "C",
+        "endIntersection": "B"
+      },
+      {
+        "id": "BD",
+        "points": [{"x": 300, "y": 300}, {"x": 400, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "B",
+        "endIntersection": "D"
+      },
+      {
+        "id": "DB",
+        "points": [{"x": 300, "y": 300}, {"x": 400, "y": 300}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "D",
+        "endIntersection": "B"
+      },
+      {
+        "id": "CE",
+        "points": [{"x": 200, "y": 200}, {"x": 300, "y": 100}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "C",
+        "endIntersection": "E"
+      },
+      {
+        "id": "EC",
+        "points": [{"x": 200, "y": 200}, {"x": 300, "y": 100}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "E",
+        "endIntersection": "C"
+      },
+      {
+        "id": "DE",
+        "points": [{"x": 400, "y": 300}, {"x": 300, "y": 100}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "D",
+        "endIntersection": "E"
+      }, 
+      {
+        "id": "ED",
+        "points": [{"x": 400, "y": 300}, {"x": 300, "y": 100}],
+        "lanes": [{"width": 4, "maxSpeed": 16.67}],
+        "startIntersection": "E",
+        "endIntersection": "D"
+      }
+    ]
+  }
