@@ -5,13 +5,47 @@
         "width": 2.0,
         "maxPosAcc": 2.0,
         "maxNegAcc": 4.5,
-        "usualPosAcc": 2.0,
+        "usualPosAcc": 12.0,
         "usualNegAcc": 4.5,
         "minGap": 2.5,
-        "maxSpeed": 16.67,
+        "maxSpeed": 40,
         "headwayTime": 1.0
       },
-      "route": ["1A", "8E"],
+      "route": ["1A", "E8"],
+      "interval": 10,
+      "startTime": 0,
+      "endTime": 3600
+    },
+    {
+      "vehicle": {
+        "length": 5.0,
+        "width": 2.0,
+        "maxPosAcc": 2.0,
+        "maxNegAcc": 4.5,
+        "usualPosAcc": 12.0,
+        "usualNegAcc": 4.5,
+        "minGap": 2.5,
+        "maxSpeed": 40,
+        "headwayTime": 1.0
+      },
+      "route": ["3B", "E7"],
+      "interval": 10,
+      "startTime": 0,
+      "endTime": 3600
+    }, 
+    {
+      "vehicle": {
+        "length": 5.0,
+        "width": 2.0,
+        "maxPosAcc": 2.0,
+        "maxNegAcc": 4.5,
+        "usualPosAcc": 12.0,
+        "usualNegAcc": 4.5,
+        "minGap": 2.5,
+        "maxSpeed": 40,
+        "headwayTime": 1.0
+      },
+      "route": ["2A", "E8"],
       "interval": 10,
       "startTime": 0,
       "endTime": 3600

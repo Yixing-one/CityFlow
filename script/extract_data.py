@@ -11,8 +11,6 @@ import json
 import os
 import sys
 import time
-
-from run_net import TestAPI
 import cityflow
 
 
@@ -75,7 +73,10 @@ def run_extraction(config_file, steps, out_path, thread_num=1, step_delay=0.0):
             "total_count": total_count,
             "vehicle_count": vehicle_count
         }
-        results.append(step_data)
+
+        #data is appended to result list when for every 360 steps
+        if((step + 1) % 3600== 0):
+            results.append(step_data)
 
         # Check if it's time to write to file
         current_time = time.time()
@@ -117,8 +118,8 @@ def run_extraction(config_file, steps, out_path, thread_num=1, step_delay=0.0):
 
 def main(argv):
     parser = argparse.ArgumentParser(description="Extract per-road vehicle counts from CityFlow simulation.")
-    parser.add_argument("--config", "-c", default=TestAPI.config_file, help="Path to CityFlow config.json")
-    parser.add_argument("--steps", "-s", type=int, default=TestAPI.period, help="Number of simulation steps to run")
+    parser.add_argument("--config", "-c", default="traffic_info.json", help="Path to CityFlow config.json")
+    parser.add_argument("--steps", "-s", type=int, default=3600, help="Number of simulation steps to run")
     parser.add_argument("--out", "-o", default="road_counts.json", help="Output JSON filename")
     parser.add_argument("--thread-num", type=int, default=1, help="Engine thread number")
     parser.add_argument("--step-delay", type=float, default=0.0, help="Optional delay (s) between steps")
